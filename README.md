@@ -1,6 +1,6 @@
 # Stewart Gregerson
 
-**This is my repository of projects built to push the latest frontier AI models as far as they will go:** simulations, military sims, games, dashboards, 3D models, UAP research and whatever comes next.
+**This is my repository of projects built to push the latest frontier AI coding agents as far as they will go:** simulations, military sims, games, dashboards, 3D models, UAP research and whatever comes next.
 
 *Samizdat* means self-published: work copied by hand and passed from reader to reader, outside the official presses. Same idea here. Take what is useful and pass it on.
 

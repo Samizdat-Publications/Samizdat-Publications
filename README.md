@@ -1,10 +1,10 @@
 # Stewart Gregerson
 
-**Things I built to see if they could be built.** They live at [samizdatpublications.com](https://samizdatpublications.com).
+**This is my repository of projects built to push the latest frontier AI models as far as they will go:** simulations, military sims, games, dashboards, 3D models, UAP research and whatever comes next.
 
-Each one started as a question. Could a browser hold the Giza plateau in five eras, every satellite in orbit, a working copy of the Antikythera mechanism, or an ecosystem that keeps itself alive? I build them with Claude Code, one at a time: simulations, games, 3D models and dashboards, partly to find out what the newest models can really do.
+*Samizdat* means self-published: work copied by hand and passed from reader to reader, outside the official presses. Same idea here. Take what is useful and pass it on.
 
-Samizdat was the practice of copying a text by hand and passing it on, outside the official presses. These are self-published in the same spirit. The source is open where it can be, so take what is useful.
+See everything at [samizdatpublications.com](https://samizdatpublications.com).
 
 ## Newest
 
